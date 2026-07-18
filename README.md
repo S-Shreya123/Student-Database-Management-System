@@ -1,6 +1,6 @@
 College Management System
 
-A console-based College Management System developed using C++ and Object-Oriented Programming principles. The system simulates core college administration workflows involving departments, students, faculty, subjects, sections, and enrollments.
+A console-based College Management System built in C++ using Object-Oriented Programming principles. The project simulates core academic administration by managing departments, students, faculty, subjects, sections, and enrollments through role-based workflows.
 
 Features:
 
